@@ -1,5 +1,5 @@
 # Secrets & environment files (NEVER commit these!)
-.env
+# .env
 backend/.env
 frontend/.env
 backend/.dev_secret
