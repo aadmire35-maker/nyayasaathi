@@ -1,0 +1,38 @@
+# Secrets & environment files (NEVER commit these!)
+.env
+backend/.env
+frontend/.env
+backend/.dev_secret
+*.pem
+*.key
+
+# Local SQLite database & WAL files
+*.db
+*.db-wal
+*.db-shm
+backend/nyayasaathi.db*
+
+# User-uploaded files & derived artifacts
+backend/storage/originals/*
+backend/storage/derived/*
+!backend/storage/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+yarn-error.log*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
